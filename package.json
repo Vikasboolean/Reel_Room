@@ -1,0 +1,15 @@
+{
+  "name": "reelroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browse and watch embeddable movie content from YouTube.",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0"
+  }
+}
